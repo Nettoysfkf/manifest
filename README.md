@@ -22,6 +22,9 @@ bitbake-layers add-layer ../source/meta-qt5
 bitbake-layers add-layer ../source/meta-clang
 bitbake-layers add-layer ../source/meta-rockchip
 bitbake-layers add-layer ../source/meta-rk-opengl
+bitbake-layers add-layer ../source/meta-ros/meta-ros-common
+bitbake-layers add-layer ../source/meta-ros/meta-ros2
+bitbake-layers add-layer ../source/meta-ros/meta-ros2-humble
 echo "MACHINE = \"rk3588-toybrick-opengl\"" >> conf/local.conf
 echo "DL_DIR = \"${TOPDIR}/downloads\"" >> conf/local.conf
 ```
