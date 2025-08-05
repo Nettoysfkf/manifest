@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com" />
+  <default revision="scarthgap" remote="github" />
+
+  <project name="Nettoysfkf/poky" path="poky" />
+  <project name="Nettoysfkf/meta-openembedded.git" path="meta-openembedded" />
+  <project name="Nettoysfkf/meta-rockchip.git" path="meta-rockchip" />
+  <project name="Nettoysfkf/meta-rk-opengl.git" path="meta-rk-opengl" />
+  <project name="Nettoysfkf/meta-clang.git" path="meta-clang" />
+  <project name="Nettoysfkf/meta-ros.git" path="meta-ros" />
+  <project name="Nettoysfkf/meta-qt5.git" path="meta-qt5" />
+</manifest>
+
